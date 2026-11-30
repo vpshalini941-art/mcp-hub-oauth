@@ -1,0 +1,16 @@
+{
+  "client_id": "https://vpshalini941-art.github.io/mcp-hub-oauth/client-metadata.json",
+  "client_name": "MCP HUB",
+  "redirect_uris": [
+    "http://127.0.0.1:3333/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "client_uri": "https://vpshalini941-art.github.io"
+}
